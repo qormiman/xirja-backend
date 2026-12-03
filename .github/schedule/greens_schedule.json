@@ -3,7 +3,8 @@
   "runs": [
     {
       "target": "2026-12-02T22:01:00+00:00",
-      "triggered": false
+      "triggered": true,
+      "missed": true
     },
     {
       "target": "2026-12-04T19:59:00+00:00",
