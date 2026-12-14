@@ -1,15 +1,13 @@
 {
-  "planned_at": "2026-12-07T08:00:10.259028+00:00",
+  "planned_at": "2026-12-14T13:57:53.311550+00:00",
   "runs": [
     {
-      "target": "2026-12-08T22:09:00+00:00",
-      "triggered": true,
-      "missed": true
+      "target": "2026-12-15T20:50:00+00:00",
+      "triggered": false
     },
     {
-      "target": "2026-12-09T23:28:00+00:00",
-      "triggered": true,
-      "missed": true
+      "target": "2026-12-16T19:30:00+00:00",
+      "triggered": false
     }
   ]
 }
